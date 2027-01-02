@@ -1,0 +1,24 @@
+
+h1 {
+  text-align: center;
+  color: blue;
+}
+
+.student {
+  background-color: lightblue;
+  width: 300px;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 10px;
+  display: inline-block;
+  vertical-align: top;
+}
+
+.student h2 {
+  color: darkblue;
+}
+
+.student p {
+  font-size: 17px;
+  color: #333;
+}

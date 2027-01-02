@@ -1,0 +1,34 @@
+.container {
+  width: 80%;
+  margin: 30px auto;
+  text-align: center;
+}
+
+h1 {
+  color: blue;
+}
+
+button {
+  background-color: blue;
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  cursor: pointer;
+  font-size: 16px;
+}
+
+.student-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 25px;
+}
+
+.student-card {
+  width: 250px;
+  padding: 15px;
+  background-color: lightblue;
+  border-radius: 10px;
+  text-align: left;
+}
